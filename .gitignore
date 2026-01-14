@@ -1,0 +1,170 @@
+# =====================================================
+# See https://help.github.com/articles/ignoring-files/
+# =====================================================
+
+# -------------------------
+# Dependencies
+# -------------------------
+node_modules/
+.pnp/
+.pnp.js
+bower_components/
+
+# -------------------------
+# Build / Production
+# -------------------------
+build/
+dist/
+out/
+.next/
+.cache/
+.tmp/
+
+# -------------------------
+# Logs
+# -------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# -------------------------
+# Environment Variables
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Testing / Coverage
+# -------------------------
+coverage/
+.nyc_output/
+jest-cache/
+cypress/videos/
+cypress/screenshots/
+
+# -------------------------
+# Runtime Data
+# -------------------------
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -------------------------
+# Editor / IDE
+# -------------------------
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# -------------------------
+# TypeScript
+# -------------------------
+*.tsbuildinfo
+
+# -------------------------
+# Python (ML / FastAPI / Data Science)
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.ipynb_checkpoints/
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+venv/
+ENV/
+env/
+.venv/
+.python-version
+
+# -------------------------
+# Jupyter / Data Files
+# -------------------------
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# -------------------------
+# Database
+# -------------------------
+*.sqlite
+*.sqlite3
+*.db
+
+# -------------------------
+# Docker
+# -------------------------
+.dockerignore
+docker-compose.override.yml
+
+# -------------------------
+# Firebase
+# -------------------------
+.firebase/
+.firebase-debug.log
+.firebaserc
+
+# -------------------------
+# Next.js / React Specific
+# -------------------------
+.next/
+.vercel/
+.turbo/
+
+# -------------------------
+# Vite
+# -------------------------
+.vite/
+
+# -------------------------
+# Expo / React Native
+# -------------------------
+.expo/
+.expo-shared/
+*.jks
+*.keystore
+
+# -------------------------
+# Misc
+# -------------------------
+*.bak
+*.tmp
+*.old
+*.orig
