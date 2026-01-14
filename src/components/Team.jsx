@@ -14,7 +14,7 @@ const Team = () => {
       name: 'Satwik Kishore',
       role: 'Founder & Chair Manager',
       description: 'Leads the company\'s vision, strategic planning, and technical direction with expertise in technology and system architecture.',
-      email: 'satwikkishore@gmail.com',
+      email: 'satwikkishore6953@gmail.com',
       linkedin: 'https://www.linkedin.com/in/satwik-kishore-805722265/',
       gradient: 'from-primary-500 to-blue-600',
       initials: 'SK',
